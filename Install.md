@@ -12,4 +12,4 @@ _In der Windowswelt_:
 
 _Unter Linux_:
 1. CLI öffnen
-2. gcc -o log4samba main.c
+2. `gcc -o log4samba main.c`
