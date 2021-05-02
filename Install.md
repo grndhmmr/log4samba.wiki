@@ -1,6 +1,6 @@
 # Installation
 
-Es keine Installation erforderlich, aber: **Compilieren**!
+Es ist keine Installation erforderlich, aber: **Compilieren**!
 
 Da es sich um ein in C geschriebenes Programm handelt, ist das umwandeln des Quellcodes in eine ausführbare Datei unumgänglich.
 
